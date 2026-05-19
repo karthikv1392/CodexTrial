@@ -3,6 +3,7 @@ import { NextResponse } from "next/server";
 
 const PROTECTED_PREFIXES = ["/learn", "/arena", "/patterns", "/gallery", "/profile"];
 
+// Next.js 16: file is proxy.ts, export is named `proxy` (or default)
 export default auth((req) => {
   const { pathname } = req.nextUrl;
   const isProtected = PROTECTED_PREFIXES.some((p) => pathname.startsWith(p));

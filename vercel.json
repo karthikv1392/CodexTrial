@@ -1,0 +1,18 @@
+{
+  "buildCommand": "npm run build",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "env": {
+    "DATABASE_URL": "@database-url",
+    "UPSTASH_REDIS_REST_URL": "@upstash-redis-rest-url",
+    "UPSTASH_REDIS_REST_TOKEN": "@upstash-redis-rest-token",
+    "AUTH_SECRET": "@auth-secret",
+    "AUTH_GOOGLE_ID": "@auth-google-id",
+    "AUTH_GOOGLE_SECRET": "@auth-google-secret",
+    "AUTH_GITHUB_ID": "@auth-github-id",
+    "AUTH_GITHUB_SECRET": "@auth-github-secret",
+    "LLM_BASE_URL": "@llm-base-url",
+    "LLM_API_KEY": "@llm-api-key",
+    "LLM_MODEL": "@llm-model"
+  }
+}
